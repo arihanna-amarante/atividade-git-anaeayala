@@ -2,3 +2,5 @@ Nome completo: Ana Clara Medeiros de Araújo
 Área de interesse: Informática
 Linguagem preferida: Python
 Atualização de teste
+Linha adicionada por A
+Linha adicionada por B
